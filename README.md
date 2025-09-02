@@ -6,10 +6,9 @@ Este repositório foi desenvolvido como parte do desafio **7 Dias de Código** d
 
 ## ✅ O que foi feito
 
-- Organização dos arquivos em pastas  
-- Criação de scripts com lógica JS  
-- Implementação de lógica com `if`, `else if`, `else`  
-- Implementação de lógica com `switch case`
+- Organização dos arquivos no projeto
+- Criação de scripts com lógica JS
+- Implementação de lógica com `if`, `else if`, `else`
 
 ---
 

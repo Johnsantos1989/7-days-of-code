@@ -19,8 +19,6 @@ Este repositório foi desenvolvido como parte do desafio **7 Dias de Código** d
 |---------------|------------------------------------------------|
 | `index.html`  | Página principal com script embutido           |
 | `script.js`   | Script principal com lógica JS                 |
-| `style.css`   | Estilização da página                          |
-| `assets/`     | Pasta com imagens utilizadas no projeto        |
 
 ---
 
